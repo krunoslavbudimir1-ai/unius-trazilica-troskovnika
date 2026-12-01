@@ -1,0 +1,10 @@
+Vrsta,Metoda,Upita,Hit@3 (broj),Hit@1,Hit@3,Precision@3,MRR@10
+Specifikacija,TF-IDF,14,14/14,0.929,1.0,0.429,0.952
+Specifikacija,E5,14,14/14,0.929,1.0,0.405,0.952
+Specifikacija,Kombinacija RRF,14,14/14,0.929,1.0,0.429,0.964
+Alternativni naziv,TF-IDF,14,8/14,0.357,0.571,0.214,0.474
+Alternativni naziv,E5,14,8/14,0.357,0.571,0.214,0.475
+Alternativni naziv,Kombinacija RRF,14,8/14,0.357,0.571,0.214,0.474
+Obični jezik,TF-IDF,12,3/12,0.083,0.25,0.083,0.201
+Obični jezik,E5,12,5/12,0.167,0.417,0.139,0.299
+Obični jezik,Kombinacija RRF,12,4/12,0.083,0.333,0.111,0.236

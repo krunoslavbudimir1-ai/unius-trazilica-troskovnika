@@ -1,0 +1,46 @@
+ID upita,Upit,Metoda,Rang,ID,Ocjena
+T41,IP kamera za video nadzor s noćnim snimanjem,TF-IDF,1,U193,0.1369
+T41,IP kamera za video nadzor s noćnim snimanjem,TF-IDF,2,U209,0.1273
+T41,IP kamera za video nadzor s noćnim snimanjem,TF-IDF,3,U033,0.11
+T41,IP kamera za video nadzor s noćnim snimanjem,E5,1,U040,0.8354
+T41,IP kamera za video nadzor s noćnim snimanjem,E5,2,U005,0.8247
+T41,IP kamera za video nadzor s noćnim snimanjem,E5,3,U137,0.8132
+T41,IP kamera za video nadzor s noćnim snimanjem,Kombinacija RRF,1,U040,0.0318
+T41,IP kamera za video nadzor s noćnim snimanjem,Kombinacija RRF,2,U033,0.0315
+T41,IP kamera za video nadzor s noćnim snimanjem,Kombinacija RRF,3,U039,0.0301
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",TF-IDF,1,U013,0.2273
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",TF-IDF,2,U195,0.2039
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",TF-IDF,3,U070,0.1788
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",E5,1,U213,0.8659
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",E5,2,U208,0.8581
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",E5,3,U189,0.8544
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",Kombinacija RRF,1,U013,0.0303
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",Kombinacija RRF,2,U195,0.0289
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",Kombinacija RRF,3,U070,0.0278
+T43,"frekventni pretvarač 7,5 kW",TF-IDF,1,U205,0.2421
+T43,"frekventni pretvarač 7,5 kW",TF-IDF,2,U206,0.2419
+T43,"frekventni pretvarač 7,5 kW",TF-IDF,3,U141,0.2246
+T43,"frekventni pretvarač 7,5 kW",E5,1,U123,0.8524
+T43,"frekventni pretvarač 7,5 kW",E5,2,U206,0.8491
+T43,"frekventni pretvarač 7,5 kW",E5,3,U205,0.8478
+T43,"frekventni pretvarač 7,5 kW",Kombinacija RRF,1,U205,0.0323
+T43,"frekventni pretvarač 7,5 kW",Kombinacija RRF,2,U206,0.0323
+T43,"frekventni pretvarač 7,5 kW",Kombinacija RRF,3,U123,0.0313
+T44,kabel NYY-J 5x25 mm2,TF-IDF,1,U157,0.3511
+T44,kabel NYY-J 5x25 mm2,TF-IDF,2,U147,0.2925
+T44,kabel NYY-J 5x25 mm2,TF-IDF,3,U175,0.2799
+T44,kabel NYY-J 5x25 mm2,E5,1,U157,0.8944
+T44,kabel NYY-J 5x25 mm2,E5,2,U044,0.8936
+T44,kabel NYY-J 5x25 mm2,E5,3,U020,0.893
+T44,kabel NYY-J 5x25 mm2,Kombinacija RRF,1,U157,0.0328
+T44,kabel NYY-J 5x25 mm2,Kombinacija RRF,2,U147,0.0315
+T44,kabel NYY-J 5x25 mm2,Kombinacija RRF,3,U020,0.0313
+T45,optički detektor dima za vatrodojavu,TF-IDF,1,U250,0.103
+T45,optički detektor dima za vatrodojavu,TF-IDF,2,U242,0.0871
+T45,optički detektor dima za vatrodojavu,TF-IDF,3,U120,0.0784
+T45,optički detektor dima za vatrodojavu,E5,1,U040,0.8294
+T45,optički detektor dima za vatrodojavu,E5,2,U070,0.8237
+T45,optički detektor dima za vatrodojavu,E5,3,U195,0.823
+T45,optički detektor dima za vatrodojavu,Kombinacija RRF,1,U040,0.032
+T45,optički detektor dima za vatrodojavu,Kombinacija RRF,2,U250,0.032
+T45,optički detektor dima za vatrodojavu,Kombinacija RRF,3,U197,0.0308

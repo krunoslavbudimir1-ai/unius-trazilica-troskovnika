@@ -1,0 +1,46 @@
+ID upita,Upit,Vrsta,Autor,Što mora biti ispunjeno,Prihvatljivi ID-jevi,Ciljani izvor
+T01,"zaštitni prekidač C16, 3-polni, s pomoćnim kontaktima",Specifikacija,AI – proba,"C16 A, 3 pola, s pomoćnim kontaktima; U188 (bez pomoćnih) i U191 (1p) ne",U186,B_Drenovac
+T02,"automatski prekidač 10 A, karakteristika B",Specifikacija,AI – proba,"10 A, karakteristika B; C10 (U214) ne",U025,Helidrom
+T03,"RCD sklopka 25 A, 30 mA, 2 pola",Specifikacija,AI – proba,"RCD 25 A, 30 mA, 2p; 40 A (U029) ne",U028,Helidrom
+T04,kabel PP00Y 5x10 mm2 pod žbukom,Specifikacija,AI – proba,PP00Y 5x10; FG16OR 5x10 (U127) ne,U075,ČM tender
+T05,kabel PP00Y 4x25 mm2 u zaštitnoj cijevi u rovu,Specifikacija,AI – proba,PP00Y 4x25 položen u rov; U072 (pod žbukom do GRO) ne,U062,F. Tuđmana
+T06,PEHD cijev 50 mm,Specifikacija,AI – proba,PEHD cijev promjera 50 mm; 75 mm ne; svjetiljke koje u opisu spominju cijev ne,"U019, U046, U179",Helidrom
+T07,uzemljenje Cu 6 mm2 žuto-zeleni vodič,Specifikacija,AI – proba,Cu 6 mm²; 4 mm² i 16 mm² ne,U051,Helidrom
+T08,PVC kabelski kanal 60x40 mm,Specifikacija,AI – proba,PVC kanal 60×40; 75×60 (U181) ne,U058,Helidrom
+T09,"relej 4 CO, 6 A, svitak 24 V AC, s podnožjem",Specifikacija,AI – proba,"4 CO, svitak 24 V AC; 2 CO / 24 V DC (U216) ne",U210,B_Drenovac
+T10,kondenzatorska baterija 1 kVAr za ugradnju u ormar,Specifikacija,AI – proba,"Qn = 1 kVAr; 1,5 kVAr (U212) ne",U213,B_Drenovac
+T11,"stropna LED svjetiljka 30 W, 3000 K, IP65",Specifikacija,AI – proba,"stropna (nadgradna ili ovjesna), 30 W, 3000 K, IP65; zidna (U098) ne","U094, U095",ČM tender
+T12,dekorativna LED svjetiljka na stupu do 49 W s konzolom,Specifikacija,AI – proba,"dekorativna, do 49 W; U013 (71,3 W) ne",U070,F. Tuđmana
+T13,razdjelni ormarić rasvjetnog stupa EKM 2050,Specifikacija,AI – proba,EKM 2050 ili jednakovrijedno; obje stavke prihvatljive,"U008, U067",OŽB Bolnica
+T14,"kabel PP00Y 3x2,5 mm2 za uvlačenje u stup javne rasvjete",Specifikacija,AI – proba,"PP00Y 3x2,5 u stup JR; isti kabel za utičnice ili bojler (U080, U082, U084) ne","U002, U063",OŽB Bolnica
+T15,kontaktor za kompenzaciju jalove snage,Alternativni naziv,AI – proba,sklopnik za kondenzatorske baterije; motorni sklopnik (U204) ne,U211,B_Drenovac
+T16,"FID sklopka četveropolna, 300 mA",Alternativni naziv,AI – proba,"RCD 4p, 300 mA; 30 mA (U028, U029) ne",U185,B_Drenovac
+T17,"prenaponska zaštita tip 1+2 za TN-S mrežu, 4 pola",Alternativni naziv,AI – proba,"odvodnik prenapona T1+T2 / klasa I+II, 4p, TN-S; ormari R-FNE (U129, U130) ne","U030, U192",Helidrom
+T18,motorni zaštitni prekidač do 10 A,Alternativni naziv,AI – proba,motorna zaštitna sklopka do 10 A,U203,B_Drenovac
+T19,inverter za fotonaponsku elektranu 20 kW,Alternativni naziv,AI – proba,dobava FN pretvarača ~20 kW; samo montaža (U136) i parametriranje (U141) ne,U123,ČM tender
+T20,solarni paneli 445 W,Alternativni naziv,AI – proba,dobava FN modula ≥ 445 Wp; montaža (U135) i nosiva konstrukcija (U121) ne,U122,ČM tender
+T21,dvostruka mrežna utičnica za LAN kabel,Alternativni naziv,AI – proba,zidna informatička priključnica 2x RJ45; BD ormarić (U100) i izvedba voda (U103) ne,U105,ČM tender
+T22,dvostruka šuko utičnica 16 A,Alternativni naziv,AI – proba,"dvije priključnice sa zaštitnim kontaktom u zajedničkom okviru; jednostruke (U055, U160, U194) ne",U091,ČM tender
+T23,trofazna CEE utičnica 16 A,Alternativni naziv,AI – proba,"trofazna priključnica 16 A, 400/380 V; utikač 32 A (U162) ne","U092, U161",ČM tender
+T24,preklopka mreža–agregat 40 A,Alternativni naziv,AI – proba,sklopka 1-0-2 mreža / isključeno / agregat,U183,B_Drenovac
+T25,sumračna sklopka za DIN šinu sa sondom,Alternativni naziv,AI – proba,svjetlosna (sumračna) sklopka s odvojenom sondom,U222,B_Drenovac
+T26,betonsko kabelsko okno s poklopcem,Alternativni naziv,AI – proba,montažni betonski kabelski zdenac s poklopcem,U048,Helidrom
+T27,krovna gromobranska hvataljka od Al žice Ø8,Alternativni naziv,AI – proba,"prihvatni (krovni) vod od Al žice Ø8 na potporama; dozemni odvodi (U112, U242) i općeniti materijal (U132) ne","U113, U243",ČM tender
+T28,okrugli pocinčani uzemljivač Ø12 mm,Alternativni naziv,AI – proba,polaganje pocinčane žice Ø12; samo spajanje s užetom (U066) ne,U065,F. Tuđmana
+T29,Čime spriječiti kondenzaciju vlage u ormaru zimi?,Obični jezik,AI – proba,grijač za ormar; sam termostat (U196) i grijalica za prostoriju (U172) ne,U198,B_Drenovac
+T30,Kako pratiti razinu vode u crpnoj stanici?,Obični jezik,AI – proba,sonda nivoa ili plovak; oba prihvatljiva,"U231, U232",B_Drenovac
+T31,Treba nam zaslon na dodir na vratima ormara za upravljanje procesom.,Obični jezik,AI – proba,operacijski panel s dodirnim zaslonom; PLC (U217) i izrada programa (U227) ne,U220,B_Drenovac
+T32,Što ugraditi da motor ne izgori od pregrijavanja ako ima PTC sondu u namotu?,Obični jezik,AI – proba,termistorski relej,U208,B_Drenovac
+T33,Kako dobiti alarme s crpne stanice u nadzorni centar preko mobilne mreže?,Obični jezik,AI – proba,GSM/GPRS modem ili implementacija prijenosa signala; sama antena (U219) ne,"U218, U228",B_Drenovac
+T34,Kako zaštititi pumpe ako nestane jedna faza?,Obični jezik,AI – proba,relej za nadzor faza,U193,B_Drenovac
+T35,Kako hladiti tehnički kontejner s opremom ljeti?,Obični jezik,AI – proba,klima uređaj za kontejner,U057,Helidrom
+T36,"Treba nam visoki stup javne rasvjete, desetak metara, s vratašcima.",Obični jezik,AI – proba,"čelični stup ~10 m s vratima; stup 4,5 m (U069) i 6 m (U169) ne",U011,OŽB Bolnica
+T37,Kako označiti trasu kabela u zemlji da ga bager ne presiječe?,Obični jezik,AI – proba,traka upozorenja ili traka za označavanje trase; štitnici (U149) i stavka iskopa rova (U017) ne,"U005, U150",OŽB Bolnica
+T38,Kako napraviti rastavljivi spoj žice i trake za mjerenje uzemljenja?,Obični jezik,AI – proba,mjerni spoj; sam ormarić mjernog spoja (U118) ne,"U117, U241",ČM tender
+T39,Kako dobiti 24 V za upravljanje iz mreže od 230 V?,Obični jezik,AI – proba,transformator 230/24 V ili napajač 230 V AC / 24 V DC,"U200, U201",B_Drenovac
+T40,Kako spojiti vanjsku i unutarnju jedinicu klime?,Obični jezik,AI – proba,"kabelska veza između jedinica; napajanje pojedine jedinice (U085, U086) ne",U087,ČM tender
+T41,IP kamera za video nadzor s noćnim snimanjem,Bez odgovora,AI – proba,u bazi nema videonadzora,,
+T42,"protupanična svjetiljka s baterijom, autonomija 1 h",Bez odgovora,AI – proba,nema svjetiljke; U076 sadrži samo rasvjetna mjesta (razvod) za protupaničnu rasvjetu,,
+T43,"frekventni pretvarač 7,5 kW",Bez odgovora,AI – proba,"u bazi su samo pretvarači od 4 kW (U205, U206)",,
+T44,kabel NYY-J 5x25 mm2,Bez odgovora,AI – proba,"postoje NYY-J 5x16 (U147) i 5x6, ali ne 5x25",,
+T45,optički detektor dima za vatrodojavu,Bez odgovora,AI – proba,nema vatrodojave; požarno tipkalo (U088) je nešto drugo,,

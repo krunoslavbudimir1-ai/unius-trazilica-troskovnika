@@ -1,0 +1,121 @@
+Metoda,ID upita,Upit,Vrsta,Autor,Prihvatljivi,Prva tri,Prvi relevantan rang,Hit@1,Hit@3,Precision@3,MRR@10
+TF-IDF,T01,"zaštitni prekidač C16, 3-polni, s pomoćnim kontaktima",Specifikacija,AI – proba,U186,"U186, U188, U191",1,1,1,0.333,1.0
+TF-IDF,T02,"automatski prekidač 10 A, karakteristika B",Specifikacija,AI – proba,U025,"U025, U026, U027",1,1,1,0.333,1.0
+TF-IDF,T03,"RCD sklopka 25 A, 30 mA, 2 pola",Specifikacija,AI – proba,U028,"U028, U029, U185",1,1,1,0.333,1.0
+TF-IDF,T04,kabel PP00Y 5x10 mm2 pod žbukom,Specifikacija,AI – proba,U075,"U075, U073, U074",1,1,1,0.333,1.0
+TF-IDF,T05,kabel PP00Y 4x25 mm2 u zaštitnoj cijevi u rovu,Specifikacija,AI – proba,U062,"U062, U072, U001",1,1,1,0.333,1.0
+TF-IDF,T06,PEHD cijev 50 mm,Specifikacija,AI – proba,"U019, U046, U179","U179, U180, U046",1,1,1,0.667,1.0
+TF-IDF,T07,uzemljenje Cu 6 mm2 žuto-zeleni vodič,Specifikacija,AI – proba,U051,"U051, U050, U052",1,1,1,0.333,1.0
+TF-IDF,T08,PVC kabelski kanal 60x40 mm,Specifikacija,AI – proba,U058,"U058, U125, U018",1,1,1,0.333,1.0
+TF-IDF,T09,"relej 4 CO, 6 A, svitak 24 V AC, s podnožjem",Specifikacija,AI – proba,U210,"U210, U216, U204",1,1,1,0.333,1.0
+TF-IDF,T10,kondenzatorska baterija 1 kVAr za ugradnju u ormar,Specifikacija,AI – proba,U213,"U213, U212, U211",1,1,1,0.333,1.0
+TF-IDF,T11,"stropna LED svjetiljka 30 W, 3000 K, IP65",Specifikacija,AI – proba,"U094, U095","U095, U094, U096",1,1,1,0.667,1.0
+TF-IDF,T12,dekorativna LED svjetiljka na stupu do 49 W s konzolom,Specifikacija,AI – proba,U070,"U013, U096, U070",3,0,1,0.333,0.333
+TF-IDF,T13,razdjelni ormarić rasvjetnog stupa EKM 2050,Specifikacija,AI – proba,"U008, U067","U008, U067, U169",1,1,1,0.667,1.0
+TF-IDF,T14,"kabel PP00Y 3x2,5 mm2 za uvlačenje u stup javne rasvjete",Specifikacija,AI – proba,"U002, U063","U002, U063, U076",1,1,1,0.667,1.0
+TF-IDF,T15,kontaktor za kompenzaciju jalove snage,Alternativni naziv,AI – proba,U211,"U213, U212, U092",,0,0,0.0,0.0
+TF-IDF,T16,"FID sklopka četveropolna, 300 mA",Alternativni naziv,AI – proba,U185,"U195, U185, U203",2,0,1,0.333,0.5
+TF-IDF,T17,"prenaponska zaštita tip 1+2 za TN-S mrežu, 4 pola",Alternativni naziv,AI – proba,"U030, U192","U030, U192, U129",1,1,1,0.667,1.0
+TF-IDF,T18,motorni zaštitni prekidač do 10 A,Alternativni naziv,AI – proba,U203,"U190, U191, U189",,0,0,0.0,0.0
+TF-IDF,T19,inverter za fotonaponsku elektranu 20 kW,Alternativni naziv,AI – proba,U123,"U143, U135, U122",,0,0,0.0,0.0
+TF-IDF,T20,solarni paneli 445 W,Alternativni naziv,AI – proba,U122,"U122, U121, U220",1,1,1,0.333,1.0
+TF-IDF,T21,dvostruka mrežna utičnica za LAN kabel,Alternativni naziv,AI – proba,U105,"U055, U194, U053",,0,0,0.0,0.0
+TF-IDF,T22,dvostruka šuko utičnica 16 A,Alternativni naziv,AI – proba,U091,"U194, U055, U026",,0,0,0.0,0.0
+TF-IDF,T23,trofazna CEE utičnica 16 A,Alternativni naziv,AI – proba,"U092, U161","U194, U055, U016",7,0,0,0.0,0.143
+TF-IDF,T24,preklopka mreža–agregat 40 A,Alternativni naziv,AI – proba,U183,"U183, U185, U221",1,1,1,0.333,1.0
+TF-IDF,T25,sumračna sklopka za DIN šinu sa sondom,Alternativni naziv,AI – proba,U222,"U222, U195, U183",1,1,1,0.333,1.0
+TF-IDF,T26,betonsko kabelsko okno s poklopcem,Alternativni naziv,AI – proba,U048,"U125, U048, U088",2,0,1,0.333,0.5
+TF-IDF,T27,krovna gromobranska hvataljka od Al žice Ø8,Alternativni naziv,AI – proba,"U113, U243","U132, U243, U114",2,0,1,0.333,0.5
+TF-IDF,T28,okrugli pocinčani uzemljivač Ø12 mm,Alternativni naziv,AI – proba,U065,"U065, U007, U066",1,1,1,0.333,1.0
+TF-IDF,T29,Čime spriječiti kondenzaciju vlage u ormaru zimi?,Obični jezik,AI – proba,U198,"U213, U212, U211",,0,0,0.0,0.0
+TF-IDF,T30,Kako pratiti razinu vode u crpnoj stanici?,Obični jezik,AI – proba,"U231, U232","U152, U228, U104",,0,0,0.0,0.0
+TF-IDF,T31,Treba nam zaslon na dodir na vratima ormara za upravljanje procesom.,Obični jezik,AI – proba,U220,"U033, U023, U021",,0,0,0.0,0.0
+TF-IDF,T32,Što ugraditi da motor ne izgori od pregrijavanja ako ima PTC sondu u namotu?,Obični jezik,AI – proba,U208,"U035, U037, U021",,0,0,0.0,0.0
+TF-IDF,T33,Kako dobiti alarme s crpne stanice u nadzorni centar preko mobilne mreže?,Obični jezik,AI – proba,"U218, U228","U039, U033, U152",4,0,0,0.0,0.25
+TF-IDF,T34,Kako zaštititi pumpe ako nestane jedna faza?,Obični jezik,AI – proba,U193,"U088, U035, U193",3,0,1,0.333,0.333
+TF-IDF,T35,Kako hladiti tehnički kontejner s opremom ljeti?,Obični jezik,AI – proba,U057,"U056, U246, U059",4,0,0,0.0,0.25
+TF-IDF,T36,"Treba nam visoki stup javne rasvjete, desetak metara, s vratašcima.",Obični jezik,AI – proba,U011,"U009, U004, U064",4,0,0,0.0,0.25
+TF-IDF,T37,Kako označiti trasu kabela u zemlji da ga bager ne presiječe?,Obični jezik,AI – proba,"U005, U150","U004, U240, U150",3,0,1,0.333,0.333
+TF-IDF,T38,Kako napraviti rastavljivi spoj žice i trake za mjerenje uzemljenja?,Obični jezik,AI – proba,"U117, U241","U238, U248, U052",,0,0,0.0,0.0
+TF-IDF,T39,Kako dobiti 24 V za upravljanje iz mreže od 230 V?,Obični jezik,AI – proba,"U200, U201","U033, U217, U034",,0,0,0.0,0.0
+TF-IDF,T40,Kako spojiti vanjsku i unutarnju jedinicu klime?,Obični jezik,AI – proba,U087,"U087, U057, U039",1,1,1,0.333,1.0
+E5,T01,"zaštitni prekidač C16, 3-polni, s pomoćnim kontaktima",Specifikacija,AI – proba,U186,"U186, U188, U187",1,1,1,0.333,1.0
+E5,T02,"automatski prekidač 10 A, karakteristika B",Specifikacija,AI – proba,U025,"U025, U027, U024",1,1,1,0.333,1.0
+E5,T03,"RCD sklopka 25 A, 30 mA, 2 pola",Specifikacija,AI – proba,U028,"U028, U185, U029",1,1,1,0.333,1.0
+E5,T04,kabel PP00Y 5x10 mm2 pod žbukom,Specifikacija,AI – proba,U075,"U075, U127, U002",1,1,1,0.333,1.0
+E5,T05,kabel PP00Y 4x25 mm2 u zaštitnoj cijevi u rovu,Specifikacija,AI – proba,U062,"U062, U001, U043",1,1,1,0.333,1.0
+E5,T06,PEHD cijev 50 mm,Specifikacija,AI – proba,"U019, U046, U179","U046, U179, U047",1,1,1,0.667,1.0
+E5,T07,uzemljenje Cu 6 mm2 žuto-zeleni vodič,Specifikacija,AI – proba,U051,"U051, U050, U052",1,1,1,0.333,1.0
+E5,T08,PVC kabelski kanal 60x40 mm,Specifikacija,AI – proba,U058,"U058, U181, U085",1,1,1,0.333,1.0
+E5,T09,"relej 4 CO, 6 A, svitak 24 V AC, s podnožjem",Specifikacija,AI – proba,U210,"U210, U216, U208",1,1,1,0.333,1.0
+E5,T10,kondenzatorska baterija 1 kVAr za ugradnju u ormar,Specifikacija,AI – proba,U213,"U213, U212, U197",1,1,1,0.333,1.0
+E5,T11,"stropna LED svjetiljka 30 W, 3000 K, IP65",Specifikacija,AI – proba,"U094, U095","U095, U094, U096",1,1,1,0.667,1.0
+E5,T12,dekorativna LED svjetiljka na stupu do 49 W s konzolom,Specifikacija,AI – proba,U070,"U070, U012, U013",1,1,1,0.333,1.0
+E5,T13,razdjelni ormarić rasvjetnog stupa EKM 2050,Specifikacija,AI – proba,"U008, U067","U067, U008, U198",1,1,1,0.667,1.0
+E5,T14,"kabel PP00Y 3x2,5 mm2 za uvlačenje u stup javne rasvjete",Specifikacija,AI – proba,"U002, U063","U044, U045, U063",3,0,1,0.333,0.333
+E5,T15,kontaktor za kompenzaciju jalove snage,Alternativni naziv,AI – proba,U211,"U244, U213, U141",,0,0,0.0,0.0
+E5,T16,"FID sklopka četveropolna, 300 mA",Alternativni naziv,AI – proba,U185,"U185, U029, U028",1,1,1,0.333,1.0
+E5,T17,"prenaponska zaštita tip 1+2 za TN-S mrežu, 4 pola",Alternativni naziv,AI – proba,"U030, U192","U030, U192, U209",1,1,1,0.667,1.0
+E5,T18,motorni zaštitni prekidač do 10 A,Alternativni naziv,AI – proba,U203,"U025, U024, U190",9,0,0,0.0,0.111
+E5,T19,inverter za fotonaponsku elektranu 20 kW,Alternativni naziv,AI – proba,U123,"U208, U123, U213",2,0,1,0.333,0.5
+E5,T20,solarni paneli 445 W,Alternativni naziv,AI – proba,U122,"U122, U059, U207",1,1,1,0.333,1.0
+E5,T21,dvostruka mrežna utičnica za LAN kabel,Alternativni naziv,AI – proba,U105,"U223, U103, U193",,0,0,0.0,0.0
+E5,T22,dvostruka šuko utičnica 16 A,Alternativni naziv,AI – proba,U091,"U194, U026, U202",,0,0,0.0,0.0
+E5,T23,trofazna CEE utičnica 16 A,Alternativni naziv,AI – proba,"U092, U161","U194, U026, U191",,0,0,0.0,0.0
+E5,T24,preklopka mreža–agregat 40 A,Alternativni naziv,AI – proba,U183,"U185, U029, U183",3,0,1,0.333,0.333
+E5,T25,sumračna sklopka za DIN šinu sa sondom,Alternativni naziv,AI – proba,U222,"U195, U222, U241",2,0,1,0.333,0.5
+E5,T26,betonsko kabelsko okno s poklopcem,Alternativni naziv,AI – proba,U048,"U048, U082, U195",1,1,1,0.333,1.0
+E5,T27,krovna gromobranska hvataljka od Al žice Ø8,Alternativni naziv,AI – proba,"U113, U243","U243, U132, U242",1,1,1,0.333,1.0
+E5,T28,okrugli pocinčani uzemljivač Ø12 mm,Alternativni naziv,AI – proba,U065,"U202, U128, U047",5,0,0,0.0,0.2
+E5,T29,Čime spriječiti kondenzaciju vlage u ormaru zimi?,Obični jezik,AI – proba,U198,"U213, U212, U107",,0,0,0.0,0.0
+E5,T30,Kako pratiti razinu vode u crpnoj stanici?,Obični jezik,AI – proba,"U231, U232","U228, U140, U076",,0,0,0.0,0.0
+E5,T31,Treba nam zaslon na dodir na vratima ormara za upravljanje procesom.,Obični jezik,AI – proba,U220,"U197, U195, U250",,0,0,0.0,0.0
+E5,T32,Što ugraditi da motor ne izgori od pregrijavanja ako ima PTC sondu u namotu?,Obični jezik,AI – proba,U208,"U213, U005, U088",,0,0,0.0,0.0
+E5,T33,Kako dobiti alarme s crpne stanice u nadzorni centar preko mobilne mreže?,Obični jezik,AI – proba,"U218, U228","U005, U033, U228",3,0,1,0.333,0.333
+E5,T34,Kako zaštititi pumpe ako nestane jedna faza?,Obični jezik,AI – proba,U193,"U033, U232, U235",,0,0,0.0,0.0
+E5,T35,Kako hladiti tehnički kontejner s opremom ljeti?,Obični jezik,AI – proba,U057,"U117, U053, U213",4,0,0,0.0,0.25
+E5,T36,"Treba nam visoki stup javne rasvjete, desetak metara, s vratašcima.",Obični jezik,AI – proba,U011,"U009, U148, U190",,0,0,0.0,0.0
+E5,T37,Kako označiti trasu kabela u zemlji da ga bager ne presiječe?,Obični jezik,AI – proba,"U005, U150","U005, U140, U240",1,1,1,0.333,1.0
+E5,T38,Kako napraviti rastavljivi spoj žice i trake za mjerenje uzemljenja?,Obični jezik,AI – proba,"U117, U241","U117, U007, U051",1,1,1,0.333,1.0
+E5,T39,Kako dobiti 24 V za upravljanje iz mreže od 230 V?,Obični jezik,AI – proba,"U200, U201","U055, U200, U209",2,0,1,0.333,0.5
+E5,T40,Kako spojiti vanjsku i unutarnju jedinicu klime?,Obični jezik,AI – proba,U087,"U240, U087, U239",2,0,1,0.333,0.5
+Kombinacija RRF,T01,"zaštitni prekidač C16, 3-polni, s pomoćnim kontaktima",Specifikacija,AI – proba,U186,"U186, U188, U191",1,1,1,0.333,1.0
+Kombinacija RRF,T02,"automatski prekidač 10 A, karakteristika B",Specifikacija,AI – proba,U025,"U025, U027, U026",1,1,1,0.333,1.0
+Kombinacija RRF,T03,"RCD sklopka 25 A, 30 mA, 2 pola",Specifikacija,AI – proba,U028,"U028, U029, U185",1,1,1,0.333,1.0
+Kombinacija RRF,T04,kabel PP00Y 5x10 mm2 pod žbukom,Specifikacija,AI – proba,U075,"U075, U073, U127",1,1,1,0.333,1.0
+Kombinacija RRF,T05,kabel PP00Y 4x25 mm2 u zaštitnoj cijevi u rovu,Specifikacija,AI – proba,U062,"U062, U001, U019",1,1,1,0.333,1.0
+Kombinacija RRF,T06,PEHD cijev 50 mm,Specifikacija,AI – proba,"U019, U046, U179","U179, U046, U180",1,1,1,0.667,1.0
+Kombinacija RRF,T07,uzemljenje Cu 6 mm2 žuto-zeleni vodič,Specifikacija,AI – proba,U051,"U051, U050, U052",1,1,1,0.333,1.0
+Kombinacija RRF,T08,PVC kabelski kanal 60x40 mm,Specifikacija,AI – proba,U058,"U058, U125, U181",1,1,1,0.333,1.0
+Kombinacija RRF,T09,"relej 4 CO, 6 A, svitak 24 V AC, s podnožjem",Specifikacija,AI – proba,U210,"U210, U216, U208",1,1,1,0.333,1.0
+Kombinacija RRF,T10,kondenzatorska baterija 1 kVAr za ugradnju u ormar,Specifikacija,AI – proba,U213,"U213, U212, U211",1,1,1,0.333,1.0
+Kombinacija RRF,T11,"stropna LED svjetiljka 30 W, 3000 K, IP65",Specifikacija,AI – proba,"U094, U095","U095, U094, U096",1,1,1,0.667,1.0
+Kombinacija RRF,T12,dekorativna LED svjetiljka na stupu do 49 W s konzolom,Specifikacija,AI – proba,U070,"U013, U070, U012",2,0,1,0.333,0.5
+Kombinacija RRF,T13,razdjelni ormarić rasvjetnog stupa EKM 2050,Specifikacija,AI – proba,"U008, U067","U008, U067, U076",1,1,1,0.667,1.0
+Kombinacija RRF,T14,"kabel PP00Y 3x2,5 mm2 za uvlačenje u stup javne rasvjete",Specifikacija,AI – proba,"U002, U063","U002, U063, U044",1,1,1,0.667,1.0
+Kombinacija RRF,T15,kontaktor za kompenzaciju jalove snage,Alternativni naziv,AI – proba,U211,"U213, U212, U233",,0,0,0.0,0.0
+Kombinacija RRF,T16,"FID sklopka četveropolna, 300 mA",Alternativni naziv,AI – proba,U185,"U185, U029, U028",1,1,1,0.333,1.0
+Kombinacija RRF,T17,"prenaponska zaštita tip 1+2 za TN-S mrežu, 4 pola",Alternativni naziv,AI – proba,"U030, U192","U030, U192, U201",1,1,1,0.667,1.0
+Kombinacija RRF,T18,motorni zaštitni prekidač do 10 A,Alternativni naziv,AI – proba,U203,"U190, U189, U025",,0,0,0.0,0.0
+Kombinacija RRF,T19,inverter za fotonaponsku elektranu 20 kW,Alternativni naziv,AI – proba,U123,"U130, U040, U057",,0,0,0.0,0.0
+Kombinacija RRF,T20,solarni paneli 445 W,Alternativni naziv,AI – proba,U122,"U122, U055, U133",1,1,1,0.333,1.0
+Kombinacija RRF,T21,dvostruka mrežna utičnica za LAN kabel,Alternativni naziv,AI – proba,U105,"U055, U036, U033",,0,0,0.0,0.0
+Kombinacija RRF,T22,dvostruka šuko utičnica 16 A,Alternativni naziv,AI – proba,U091,"U194, U026, U055",,0,0,0.0,0.0
+Kombinacija RRF,T23,trofazna CEE utičnica 16 A,Alternativni naziv,AI – proba,"U092, U161","U194, U026, U055",7,0,0,0.0,0.143
+Kombinacija RRF,T24,preklopka mreža–agregat 40 A,Alternativni naziv,AI – proba,U183,"U185, U183, U029",2,0,1,0.333,0.5
+Kombinacija RRF,T25,sumračna sklopka za DIN šinu sa sondom,Alternativni naziv,AI – proba,U222,"U195, U222, U056",2,0,1,0.333,0.5
+Kombinacija RRF,T26,betonsko kabelsko okno s poklopcem,Alternativni naziv,AI – proba,U048,"U048, U125, U079",1,1,1,0.333,1.0
+Kombinacija RRF,T27,krovna gromobranska hvataljka od Al žice Ø8,Alternativni naziv,AI – proba,"U113, U243","U132, U243, U114",2,0,1,0.333,0.5
+Kombinacija RRF,T28,okrugli pocinčani uzemljivač Ø12 mm,Alternativni naziv,AI – proba,U065,"U065, U066, U007",1,1,1,0.333,1.0
+Kombinacija RRF,T29,Čime spriječiti kondenzaciju vlage u ormaru zimi?,Obični jezik,AI – proba,U198,"U213, U212, U082",,0,0,0.0,0.0
+Kombinacija RRF,T30,Kako pratiti razinu vode u crpnoj stanici?,Obični jezik,AI – proba,"U231, U232","U228, U076, U152",,0,0,0.0,0.0
+Kombinacija RRF,T31,Treba nam zaslon na dodir na vratima ormara za upravljanje procesom.,Obični jezik,AI – proba,U220,"U023, U226, U195",,0,0,0.0,0.0
+Kombinacija RRF,T32,Što ugraditi da motor ne izgori od pregrijavanja ako ima PTC sondu u namotu?,Obični jezik,AI – proba,U208,"U140, U088, U040",,0,0,0.0,0.0
+Kombinacija RRF,T33,Kako dobiti alarme s crpne stanice u nadzorni centar preko mobilne mreže?,Obični jezik,AI – proba,"U218, U228","U033, U152, U228",3,0,1,0.333,0.333
+Kombinacija RRF,T34,Kako zaštititi pumpe ako nestane jedna faza?,Obični jezik,AI – proba,U193,"U088, U235, U129",6,0,0,0.0,0.167
+Kombinacija RRF,T35,Kako hladiti tehnički kontejner s opremom ljeti?,Obični jezik,AI – proba,U057,"U056, U057, U053",2,0,1,0.333,0.5
+Kombinacija RRF,T36,"Treba nam visoki stup javne rasvjete, desetak metara, s vratašcima.",Obični jezik,AI – proba,U011,"U009, U141, U011",3,0,1,0.333,0.333
+Kombinacija RRF,T37,Kako označiti trasu kabela u zemlji da ga bager ne presiječe?,Obični jezik,AI – proba,"U005, U150","U240, U004, U064",4,0,0,0.0,0.25
+Kombinacija RRF,T38,Kako napraviti rastavljivi spoj žice i trake za mjerenje uzemljenja?,Obični jezik,AI – proba,"U117, U241","U238, U007, U051",7,0,0,0.0,0.143
+Kombinacija RRF,T39,Kako dobiti 24 V za upravljanje iz mreže od 230 V?,Obični jezik,AI – proba,"U200, U201","U033, U217, U198",10,0,0,0.0,0.1
+Kombinacija RRF,T40,Kako spojiti vanjsku i unutarnju jedinicu klime?,Obični jezik,AI – proba,U087,"U087, U057, U085",1,1,1,0.333,1.0

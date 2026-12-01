@@ -1,0 +1,10 @@
+# Verzije korištene u pokusu u Google Colabu (27. 11. 2026.)
+scikit-learn==1.6.1
+sentence-transformers==5.7.0
+faiss-cpu==1.16.0
+# Ostale biblioteke (Colab ih već ima)
+numpy
+pandas>=2.1
+openpyxl>=3.1
+matplotlib>=3.5
+ipython
